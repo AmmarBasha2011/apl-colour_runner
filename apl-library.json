@@ -2,7 +2,7 @@
   "name": "colour_runner",
   "package": "colour-runner",
   "version": "1.0.0",
-  "title": "مكتبة colour_runner — مكتبة colour_runner للغة APL للغة APL",
+  "title": "مكتبة colour_runner للغة APL",
   "description": "مكتبة colour_runner للغة APL. كلمات عربية للغة APL تلف حزمة colour_runner.",
   "entry": "colour_runner_funcs.py",
   "license": "PSF-2.0",
