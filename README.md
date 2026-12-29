@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة colour_runner للغة APL
 
 مكتبة colour_runner للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `colour_runner`.
